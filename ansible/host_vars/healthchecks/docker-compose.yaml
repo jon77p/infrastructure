@@ -2,7 +2,7 @@
 version: "3"
 services:
   healthchecks:
-    image: linuxserver/healthchecks:latest@sha256:80c931ae7db60061a55c0071bd0cd279f9dabae1c0c420b8d495d3e30489f2f6
+    image: linuxserver/healthchecks:latest@sha256:c15e4adf1f80a055c30dc0a32265f58e80d5de84dbdee7a98293d7e25436024a
     volumes:
       - "{{ docker_volume_dirs.healthchecks[0] }}:/config"
     ports:
