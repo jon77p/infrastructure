@@ -14,13 +14,13 @@ jobs:
           fetch-depth: 0 # fetch all history so multiple commits can be scanned
       # Configure 1Password Service Account
       - name: Configure 1Password Service Account
-        uses: 1Password/load-secrets-action/configure@70062d7a876d3eb6334754fa26efd2fbd90c32f2 # v5
+        uses: 1Password/load-secrets-action/configure@55bb48c218ea7595f76ba4566718d9d09d9ab9c8 # v5
         id: configure-1password
         with:
           service-account-token: ${{ secrets.OP_SERVICE_ACCOUNT_TOKEN }}
       # Fetch GITGUARDIAN_API_KEY from 1Password using load-secrets-action
       - name: Fetch Secrets from 1Password
-        uses: 1Password/load-secrets-action@70062d7a876d3eb6334754fa26efd2fbd90c32f2 # v5
+        uses: 1Password/load-secrets-action@55bb48c218ea7595f76ba4566718d9d09d9ab9c8 # v5
         id: fetch-secrets
         with:
           export-env: false
