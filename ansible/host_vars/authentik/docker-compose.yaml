@@ -102,7 +102,7 @@ services:
   # TSIDP
   tsidp:
     container_name: tsidp
-    image: ghcr.io/tailscale/tsidp:latest@sha256:cf03611ba9e642a0e6cd7cd92954ecd314731a06756a763be5f0148a92d9f306
+    image: ghcr.io/tailscale/tsidp:latest@sha256:44946ecac47565ea116a5ac7f93db75736f0ef5a6985d3d218d7756309b61dc3
     restart: always
     volumes:
       - "{{ docker_volume_dirs.tsidp[0].path }}:/data"
