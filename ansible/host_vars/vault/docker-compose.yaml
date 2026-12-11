@@ -14,7 +14,7 @@ services:
     restart: always
     command: [vault, server, -config, /vault/config/config.hcl]
   opconnect_api:
-    image: 1password/connect-api:latest@sha256:0f74924c55c9156b8116f59f485223b2c2d30a5148d362562aa27838159bdffa
+    image: 1password/connect-api:latest@sha256:9b653c5e6dc66e7cf61f247a27044b8bb2abecc7a55911eb32916d4fbfb3be12
     volumes:
       - "{{ docker_volume_dirs.opconnect[0].path }}/1password-credentials.json:/home/opuser/.op/1password-credentials.json"
       - data:/home/opuser/.op/data
