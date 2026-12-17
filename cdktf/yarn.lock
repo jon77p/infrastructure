@@ -5050,8 +5050,8 @@ __metadata:
   linkType: hard
 
 "jsii-rosetta@npm:^5.8.8":
-  version: 5.9.79
-  resolution: "jsii-rosetta@npm:5.9.79"
+  version: 5.9.80
+  resolution: "jsii-rosetta@npm:5.9.80"
   dependencies:
     "@jsii/check-node": "npm:^1.143.0"
     "@jsii/spec": "npm:^1.143.0"
@@ -5068,13 +5068,13 @@ __metadata:
     yargs: "npm:^17.7.3"
   bin:
     jsii-rosetta: bin/jsii-rosetta
-  checksum: 10c0/35be330ce33825a6a617305ed8f0d05f087f1d829571a5dab1731a36a76c0569af735cab321821a1eb6d2c4736c6d4164de2a0975f7884ad7f9507385373d967
+  checksum: 10c0/6d8699063f7e9a9305b4d3b05cf49bc2076c186a70d84bfe50d1bdc0aabee123ca107cb7fcd7dd9e4eb63779a0f91f35455ad16abf091324ccafcaad1c841348
   languageName: node
   linkType: hard
 
 "jsii-rosetta@npm:^6.0.0":
-  version: 6.0.29
-  resolution: "jsii-rosetta@npm:6.0.29"
+  version: 6.0.30
+  resolution: "jsii-rosetta@npm:6.0.30"
   dependencies:
     "@jsii/check-node": "npm:^1.143.0"
     "@jsii/spec": "npm:^1.143.0"
@@ -5091,7 +5091,7 @@ __metadata:
     yargs: "npm:^17.7.3"
   bin:
     jsii-rosetta: bin/jsii-rosetta
-  checksum: 10c0/fac2cd7cafaf6cfa7f1052b686cdbc11ce997a73d74e9ae10eb84409eb7ae909339247f414fe2728db933ccc23f03218fe195ad72601056d90bde4d8efe86708
+  checksum: 10c0/1456dec32071d512186947e75710194be38ff5036830ada9182d08a27408917bb79e944e28f5bae4f13d8ab1cc9fc9abdec4b5d2cc9596fa8a41724042ae1814
   languageName: node
   linkType: hard
 
@@ -5118,8 +5118,8 @@ __metadata:
   linkType: hard
 
 "jsii@npm:^5.8.9, jsii@npm:~5.9.1":
-  version: 5.9.64
-  resolution: "jsii@npm:5.9.64"
+  version: 5.9.65
+  resolution: "jsii@npm:5.9.65"
   dependencies:
     "@jsii/check-node": "npm:1.143.0"
     "@jsii/spec": "npm:1.143.0"
@@ -5135,13 +5135,13 @@ __metadata:
     yargs: "npm:^17.7.3"
   bin:
     jsii: bin/jsii
-  checksum: 10c0/0e4bdfbe0270a75cbe70b95dfaabb4266738aa0b42e28785943b8876e65ba49ed513b898ecaa02e7f3bd87dbe477b081bb25d79c0a8a68525ad7f23296b172e4
+  checksum: 10c0/208a80eeb6d7bdad1ece6efb765d050d8ffcbef1d3330df3c2792f6630b2affb1e280fb6cb65e52701b6fae0876f7b9a8db60e26fa4b5be8e87ee3f2b2f9587f
   languageName: node
   linkType: hard
 
 "jsii@npm:^6.0.0, jsii@npm:~6.0.0":
-  version: 6.0.26
-  resolution: "jsii@npm:6.0.26"
+  version: 6.0.27
+  resolution: "jsii@npm:6.0.27"
   dependencies:
     "@jsii/check-node": "npm:1.143.0"
     "@jsii/spec": "npm:1.143.0"
@@ -5157,7 +5157,7 @@ __metadata:
     yargs: "npm:^17.7.3"
   bin:
     jsii: bin/jsii
-  checksum: 10c0/4a3afa7aeb897467d7b0d023f1b747fc7ce9159578c71a65f64c1bb0a995acebf23ea4b6b6e6e1cd1aef579077599e8c06acfc54a63fdfce47d549609988ff95
+  checksum: 10c0/de2b02a4c9dd39b951a3189048920753dc03431086b6559e56fcc2596240d82d39c50f2bb522833d81dc48bb05c9117dded4283c7a24e6ca33b7cc0636ddf29c
   languageName: node
   linkType: hard
 
