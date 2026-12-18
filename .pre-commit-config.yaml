@@ -103,6 +103,6 @@ repos:
       - id: tfsec
   # Docker-related hooks
   - repo: https://github.com/hadolint/hadolint
-    rev: 362774a60f0f9bec4aabb7c6c367a7c40630ee00 # frozen: v2.16.1
+    rev: 705243a7125060530cad1a88f8b04c39934a8345 # frozen: v2.17.0
     hooks:
       - id: hadolint-docker
