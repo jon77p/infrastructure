@@ -2,7 +2,7 @@
 version: "3"
 services:
   ghost:
-    image: ghost:latest@sha256:dcde808eec117c9780bd6eb50152016088e78d02e113fbf5d5b75075b76e2555
+    image: ghost:latest@sha256:ed828750b117c82aa6d35fcb65e8581df2ac68a1820bc4cd10a0d81df1449295
     volumes:
       - "{{ docker_volume_dirs.ghost[0] }}/config.production.json:/var/lib/ghost/config.production.json"
       - "{{ docker_volume_dirs.ghost[1] }}:/var/lib/ghost/content"
