@@ -3,5 +3,5 @@ yamllint==1.38.0
 ansible==15.1.0
 ansible-lint==26.11.1
 jmespath==1.1.0
-pylint-venv==3.0.5
+pylint-venv==3.0.6
 cdktf==0.21.0
