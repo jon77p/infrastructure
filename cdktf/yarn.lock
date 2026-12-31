@@ -1184,13 +1184,23 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@jsii/check-node@npm:1.500.0, @jsii/check-node@npm:^1.143.0, @jsii/check-node@npm:^1.144.0":
+"@jsii/check-node@npm:1.500.0, @jsii/check-node@npm:^1.144.0":
   version: 1.500.0
   resolution: "@jsii/check-node@npm:1.500.0"
   dependencies:
     chalk: "npm:^4.1.2"
     semver: "npm:^7.8.6"
   checksum: 10c0/21283c9c5dcb5caf151e32d3f683d047d07e0de69263d32bfb2df5b285fb2a3e1f63a425f50a98ba9d9280b793a3e4230ae1a8e6842ca7d06aee028fa10344ed
+  languageName: node
+  linkType: hard
+
+"@jsii/check-node@npm:^1.500.0, @jsii/check-node@npm:^1.501.0":
+  version: 1.501.0
+  resolution: "@jsii/check-node@npm:1.501.0"
+  dependencies:
+    chalk: "npm:^4.1.2"
+    semver: "npm:^7.8.6"
+  checksum: 10c0/e17c1aa645a48850e1a69518dd1c23feae898928aaad31d0c8c4eee33c6f00dec9f0fc6d1c90db2a52cc9125078e124f397c93356533620accd12328c5214043
   languageName: node
   linkType: hard
 
@@ -1208,10 +1218,17 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@jsii/spec@npm:1.500.0, @jsii/spec@npm:^1.112.0, @jsii/spec@npm:^1.124.0, @jsii/spec@npm:^1.143.0, @jsii/spec@npm:^1.144.0":
+"@jsii/spec@npm:1.500.0, @jsii/spec@npm:^1.112.0, @jsii/spec@npm:^1.124.0, @jsii/spec@npm:^1.144.0":
   version: 1.500.0
   resolution: "@jsii/spec@npm:1.500.0"
   checksum: 10c0/97d26ddd8659a8f490e958d2c6cec92b09a049b0face4532ae88448e21e4ef77cc8a47eadaae12bb4838d7ef876023aac04151e56ede76e7a88174e6abcdec85
+  languageName: node
+  linkType: hard
+
+"@jsii/spec@npm:^1.500.0, @jsii/spec@npm:^1.501.0":
+  version: 1.501.0
+  resolution: "@jsii/spec@npm:1.501.0"
+  checksum: 10c0/bc1e07643e091c852b2ebdd153bd12397dab6546d4df7d54b4dec692f5d1cf3257ae18ee665f746989b31a0bb9a151a94a086b36f4f3db41675936243c6ee2fb
   languageName: node
   linkType: hard
 
@@ -5184,11 +5201,11 @@ __metadata:
   linkType: hard
 
 "jsii-rosetta@npm:^5.8.8":
-  version: 5.9.80
-  resolution: "jsii-rosetta@npm:5.9.80"
+  version: 5.9.82
+  resolution: "jsii-rosetta@npm:5.9.82"
   dependencies:
-    "@jsii/check-node": "npm:^1.143.0"
-    "@jsii/spec": "npm:^1.143.0"
+    "@jsii/check-node": "npm:^1.501.0"
+    "@jsii/spec": "npm:^1.501.0"
     "@xmldom/xmldom": "npm:^0.9.12"
     chalk: "npm:^4"
     commonmark: "npm:^0.31.2"
@@ -5196,22 +5213,22 @@ __metadata:
     jsii: "npm:~5.9.1"
     semver: "npm:^7.8.6"
     semver-intersect: "npm:^1.5.0"
-    stream-json: "npm:^3.9.0"
+    stream-json: "npm:^3.9.1"
     typescript: "npm:~5.9"
     workerpool: "npm:^6.5.1"
     yargs: "npm:^17.7.3"
   bin:
     jsii-rosetta: bin/jsii-rosetta
-  checksum: 10c0/6d8699063f7e9a9305b4d3b05cf49bc2076c186a70d84bfe50d1bdc0aabee123ca107cb7fcd7dd9e4eb63779a0f91f35455ad16abf091324ccafcaad1c841348
+  checksum: 10c0/1f0f8b85e9644a478748d4d7372e01411da2d2a9a796ce9c9d0a96ddb4a71558d8ded82b0c7208c82dfd3d80ce800917d64c96027da50e1d854ad2d0d2e9d451
   languageName: node
   linkType: hard
 
 "jsii-rosetta@npm:^7.0.0":
-  version: 7.1.2
-  resolution: "jsii-rosetta@npm:7.1.2"
+  version: 7.1.4
+  resolution: "jsii-rosetta@npm:7.1.4"
   dependencies:
-    "@jsii/check-node": "npm:^1.144.0"
-    "@jsii/spec": "npm:^1.144.0"
+    "@jsii/check-node": "npm:^1.500.0"
+    "@jsii/spec": "npm:^1.500.0"
     "@typescript/native": "npm:typescript@7.1.2"
     "@xmldom/xmldom": "npm:^0.9.12"
     chalk: "npm:^4"
@@ -5225,7 +5242,7 @@ __metadata:
     yargs: "npm:^17.7.3"
   bin:
     jsii-rosetta: bin/jsii-rosetta
-  checksum: 10c0/dcb522187cea876b77fc430a7eb9b40f9d4e9302ecb94c4943319eecb75c03b7c5adb8b1958daf3f85067884011802ec15a4a1ed984eb4ad5320e796c0773eef
+  checksum: 10c0/814fbd0f55c8a6630ddb02ac94653173fad276d3994a2c800fcee013896f7b56c2cddaccc03c76e47711776c9d92f1fc78efa5d768c1281e8e0c1cab26578b04
   languageName: node
   linkType: hard
 
@@ -6720,6 +6737,13 @@ __metadata:
   languageName: node
   linkType: hard
 
+"stream-chain@npm:^4.4.3":
+  version: 4.4.3
+  resolution: "stream-chain@npm:4.4.3"
+  checksum: 10c0/4e05b99055e3de63c99a378f2723f876a38e2cf21d072deb8ae88466fa542305ef040438f8af6261ea9f41988724419f8135dd5a6408348370a58ee79439f547
+  languageName: node
+  linkType: hard
+
 "stream-json@npm:^1.9.1":
   version: 1.9.1
   resolution: "stream-json@npm:1.9.1"
@@ -6735,6 +6759,15 @@ __metadata:
   dependencies:
     stream-chain: "npm:^4.4.2"
   checksum: 10c0/07c2691057d874f78bb9dd1453666dbdd4e66819125def54140665677fd344f1156b756c9529aec212e6145bcb9a0c4ff3f5fc794fc607c58aa3881d596febb4
+  languageName: node
+  linkType: hard
+
+"stream-json@npm:^3.9.1":
+  version: 3.9.1
+  resolution: "stream-json@npm:3.9.1"
+  dependencies:
+    stream-chain: "npm:^4.4.3"
+  checksum: 10c0/86a141d8ed597133d7d71972cc465521d24b85658c6b0861c98b9453cd1dbc46beefc838731a65a40d24c396fee63ad2b7af136ce2e4ec6d83c57f5de02bf5c7
   languageName: node
   linkType: hard
 
